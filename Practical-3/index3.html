@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 8px gray;
+        }
+
+        .card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+        }
+
+        .card h2 {
+            color: darkblue;
+        }
+
+        .card:hover {
+            background-color: lightblue;
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        .toggle-button {
+            padding: 9px 14px;
+            border: 0;
+            border-radius: 6px;
+            background-color: darkblue;
+            color: white;
+            cursor: pointer;
+        }
+
+        .toggle-button:hover {
+            background-color: #00008b;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                width: 90%;
+                box-sizing: border-box;
+            }
+        }
+    </style>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="card">
+
+        <img src="photoMy.jpeg"
+             alt="My Photo">
+
+        <h2>Aman Mishra</h2>
+
+        <button class="toggle-button" id="toggle-details" type="button"
+                aria-controls="student-details" aria-expanded="true">
+            Hide Details
+        </button>
+
+        <div id="student-details">
+            <p><b>Course:</b> B.Tech AI &amp; ML</p>
+            <p><b>College:</b> Rungta International Skills University</p>
+            <p><b>Year:</b> First Year</p>
+            <p><b>Email:</b> aman9301mishra@gmail.com</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
